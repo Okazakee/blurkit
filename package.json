@@ -19,7 +19,7 @@
   "devDependencies": {
     "@oxlint/plugins": "1.78.0",
     "@playwright/test": "^1.62.1",
-    "@types/node": "^25.6.2",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "oxlint": "1.78.0",
     "prettier": "^3.9.6",
