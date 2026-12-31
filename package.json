@@ -17,14 +17,14 @@
     "docs:check:test": "node --test tools/docs/check.test.mjs"
   },
   "devDependencies": {
-    "@oxlint/plugins": "1.78.0",
-    "@playwright/test": "^1.62.1",
+    "@oxlint/plugins": "1.100.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "oxlint": "1.78.0",
-    "prettier": "^3.9.6",
-    "tsdown": "^0.22.14",
-    "turbo": "^2.9.14",
+    "oxlint": "1.100.0",
+    "prettier": "^3.10.3",
+    "tsdown": "^0.23.13",
+    "turbo": "^2.11.17",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
