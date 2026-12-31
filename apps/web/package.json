@@ -9,20 +9,20 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.1",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/react": "^6.0.5",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "~7.4.7",
-    "astro-expressive-code": "^0.44.3",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "~7.5.3",
+    "astro-expressive-code": "^0.44.4",
     "blurkit": "workspace:*",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "pagefind": "^1.5.2",
+    "@astrojs/check": "^0.9.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "pagefind": "^1.6.0",
     "typescript": "^6.0.3"
   }
 }

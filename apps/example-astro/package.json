@@ -8,12 +8,12 @@
     "check": "astro check"
   },
   "dependencies": {
-    "astro": "~7.4.7",
+    "astro": "~7.5.3",
     "blurkit": "workspace:*",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "typescript": "^6.0.3",
     "vite": "^8.4.6"
   }
