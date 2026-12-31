@@ -10,11 +10,13 @@ overrides:
   sharp: ^0.35.4
   devalue: ^5.9.3
   source-map-js: ^1.2.2
-  postcss-selector-parser: ^7.1.6
+  postcss-selector-parser: ^7.1.8
   http-cache-semantics: ^4.3.0
   zod: ^4.6.6
   semver@^6.0.0: ^6.3.2
   semver@^7.0.0: ^7.8.6
   smol-toml: ^1.8.1
   css-what@^7.0.0: ^8.1.0
-  "vite@^8.0.0": ^8.3.7
+  css-select@^6.0.0: ^7.0.0
+  js-yaml@^4.0.0: ^4.3.3
+  "vite@^8.0.0": ^8.4.6

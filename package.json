@@ -19,13 +19,13 @@
   "devDependencies": {
     "@oxlint/plugins": "1.78.0",
     "@playwright/test": "^1.62.1",
-    "@types/node": "^25.6.2",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "oxlint": "1.78.0",
     "prettier": "^3.9.6",
     "tsdown": "^0.22.14",
     "turbo": "^2.9.14",
     "typescript": "^7.0.2",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   }
 }
