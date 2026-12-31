@@ -7,7 +7,7 @@
 
 Universal image placeholder generation for Node, Bun, Deno, browsers, edge runtimes, Cloudflare Workers, and WASM-first runtimes.
 
-`blurkit` takes an image and returns a ready-to-render placeholder `dataURL` plus the hash, dimensions, and source metadata. One call hides the decode, resize, hash, and render pipeline.
+`blurkit` takes an image and returns a ready-to-render placeholder `dataURL` plus the hash, dimensions, and source metadata. A single call handles decoding, resizing, hashing, and rendering.
 
 **Documentation:** <https://blurkit.okazakee.dev/docs/>
 
@@ -57,9 +57,9 @@ console.log(result.meta.originalWidth, result.meta.originalHeight)
 | ------------------ | -------------------- | -------------------------------------- |
 | Node, Bun          | `blurkit/node`       | `sharp`                                |
 | Deno               | `blurkit/deno`       | `blurkit-wasm-codecs`                  |
-| Browser            | `blurkit/browser`    | —                                      |
+| Browser            | `blurkit/browser`    | None                                   |
 | Edge workers       | `blurkit/edge`       | `blurkit-wasm-codecs` for the fallback |
-| Cloudflare Workers | `blurkit/cloudflare` | —                                      |
+| Cloudflare Workers | `blurkit/cloudflare` | None                                   |
 | WASM runtimes      | `blurkit/wasm`       | `blurkit-wasm-codecs`                  |
 
 The root import (`import { encode } from 'blurkit'`) resolves through package export conditions (`node`, `browser`, `worker`, `deno`). Prefer explicit entrypoints in applications and libraries.
@@ -96,7 +96,7 @@ Add `--backend wasm` to skip `sharp`; it requires `blurkit-wasm-codecs`. Full fl
 
 ## Contributing
 
-- [CONTRIBUTING.md](./CONTRIBUTING.md) — local setup, tests, and expectations
-- [COMMIT_CONVENTIONS.md](./COMMIT_CONVENTIONS.md) — commit subject rules and deploy triggers
-- [PUBLISHING.md](./PUBLISHING.md) — release and website deployment workflows
-- [ROADMAP.md](./ROADMAP.md) — product boundary, committed work, and exploratory ideas
+- [CONTRIBUTING.md](./CONTRIBUTING.md): local setup, tests, and expectations
+- [COMMIT_CONVENTIONS.md](./COMMIT_CONVENTIONS.md): commit subject rules and deploy triggers
+- [PUBLISHING.md](./PUBLISHING.md): release and website deployment workflows
+- [ROADMAP.md](./ROADMAP.md): product boundary, committed work, and exploratory ideas

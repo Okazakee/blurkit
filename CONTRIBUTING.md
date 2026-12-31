@@ -65,7 +65,7 @@ dynamic import. When changing the build, verify with:
 node .github/scripts/validate-packed-package.mjs
 ```
 
-which packs both packages, runs publint and `@arethetypeswrong/cli`, smokes every
+This command packs both packages, runs publint and `@arethetypeswrong/cli`, smokes every
 entrypoint as ESM and CJS, typechecks a consumer, scans module graphs, and checks
 the bundles.
 
@@ -99,7 +99,7 @@ Use conventional commit subjects when possible:
 - `perf: ...`
 - `chore: ...`
 
-For website auto-deploy on `main`, commit subject must match:
+For website auto-deploy on `main`, the commit subject must match:
 
 ```text
 ^(feat|fix|docs|refactor|perf)\(website\):

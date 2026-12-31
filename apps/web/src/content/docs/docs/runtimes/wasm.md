@@ -39,7 +39,7 @@ const result = await encode('https://example.com/image.webp', {
 - Local filesystem path strings are rejected.
 - Decode support is intentionally limited to PNG/JPEG/WebP.
 - Remote URL input still depends on network reachability and runtime fetch behavior.
-- If codecs package is missing, calls throw `BLURKIT_MISSING_WASM_CODECS`.
+- If the codecs package is missing, calls throw `BLURKIT_MISSING_WASM_CODECS`.
 
 ## Related
 

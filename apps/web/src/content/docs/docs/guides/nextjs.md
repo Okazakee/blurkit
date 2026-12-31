@@ -6,7 +6,7 @@ kind: guide
 
 ## When this pattern fits
 
-Use this pattern when image URLs are known in build-time or server-side code.
+Use this pattern when image URLs are known at build time or in server-side code.
 
 ## Server Component
 
@@ -45,7 +45,7 @@ export default async function HeroImage() {
 
 ## Known integration caveat: Turbopack and native Sharp resolution
 
-Blurkit's Node runtime needs Sharp, and Blurkit itself lazy-loads it behind `await import('sharp')` — importing `blurkit/node` never executes Sharp eagerly.
+Blurkit's Node runtime needs Sharp, and Blurkit itself lazy-loads it behind `await import('sharp')`: importing `blurkit/node` never executes Sharp eagerly.
 
 A production Next.js 16 + Turbopack + Vercel deployment was observed to break Sharp/libvips native resolution when Sharp was explicitly forced into `serverExternalPackages`. Allowing Next/Turbopack to handle Sharp normally (the default) resolved that deployment.
 
