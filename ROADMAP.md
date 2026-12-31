@@ -26,11 +26,11 @@ No new feature work is committed beyond keeping the supported runtimes green and
 
 Ideas with user signal but no committed delivery:
 
-- **Vercel Edge adapter** (`blurkit/vercel-edge`) — wrap the edge path with Vercel-specific caveats and config.
-- **Netlify Edge adapter** (`blurkit/netlify-edge`) — explicit runtime contract and fewer surprises.
-- **Fastly Compute adapter** — strong signal for serious edge support.
-- **React Native / Expo runtime** — generate placeholders client-side from picked images.
-- **Electron runtime** — local file paths for desktop CMS and media tooling.
+- **Vercel Edge adapter** (`blurkit/vercel-edge`): wrap the edge path with Vercel-specific caveats and config.
+- **Netlify Edge adapter** (`blurkit/netlify-edge`): explicit runtime contract and fewer surprises.
+- **Fastly Compute adapter**: strong signal for serious edge support.
+- **React Native / Expo runtime**: generate placeholders client-side from picked images.
+- **Electron runtime**: local file paths for desktop CMS and media tooling.
 
 Listing an item here does not mean it ships. Each needs an issue, a runtime contract, and CI coverage before it becomes committed.
 

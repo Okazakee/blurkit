@@ -41,12 +41,12 @@ Full contract: [API: Result](/docs/api/result/). Options and defaults: [API: Opt
 
 ## Choose your entrypoint
 
-- `blurkit/node` — build steps, servers, CMS jobs.
-- `blurkit/deno` — Deno with local paths and wasm-backed decode.
-- `blurkit/browser` — `File`/`Blob` uploads in the client.
-- `blurkit/edge` — worker runtimes with native decode, wasm when unavailable.
-- `blurkit/cloudflare` — Workers that transform through `cf.image`.
-- `blurkit/wasm` — runtimes without native decode APIs.
+- `blurkit/node`: build steps, servers, CMS jobs.
+- `blurkit/deno`: Deno with local paths and wasm-backed decode.
+- `blurkit/browser`: `File`/`Blob` uploads in the client.
+- `blurkit/edge`: worker runtimes with native decode, wasm when unavailable.
+- `blurkit/cloudflare`: Workers that transform through `cf.image`.
+- `blurkit/wasm`: runtimes without native decode APIs.
 
 The [runtime matrix](/docs/installation/#runtime-compatibility-matrix) lists decode backends, accepted inputs, and the extra package each entrypoint needs.
 

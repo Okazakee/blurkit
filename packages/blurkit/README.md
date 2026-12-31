@@ -23,7 +23,7 @@ npm install blurkit
 
 - Supported range: `>=0.34.5 <0.36.0` (verified against 0.34.x and 0.35.x).
 - It is declared as an optional dependency and optional peer dependency, so it installs automatically unless optional dependencies are skipped.
-- Skipped optional deps? Run `npm install sharp`.
+- If optional dependencies were skipped, run `npm install sharp`.
 
 ### WASM codecs
 
@@ -52,9 +52,9 @@ console.log(result.hash)
 | -------------------- | ------------------------------ | -------------------------------------- |
 | `blurkit/node`       | Node, Bun                      | `sharp`                                |
 | `blurkit/deno`       | Deno                           | `blurkit-wasm-codecs`                  |
-| `blurkit/browser`    | Browsers                       | —                                      |
+| `blurkit/browser`    | Browsers                       | None                                   |
 | `blurkit/edge`       | Worker-style runtimes          | `blurkit-wasm-codecs` for the fallback |
-| `blurkit/cloudflare` | Cloudflare Workers             | —                                      |
+| `blurkit/cloudflare` | Cloudflare Workers             | None                                   |
 | `blurkit/wasm`       | Runtimes without native decode | `blurkit-wasm-codecs`                  |
 
 ```ts

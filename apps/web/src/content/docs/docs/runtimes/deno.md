@@ -50,7 +50,7 @@ const result = await encode('./public/hero.jpg', {
 ## Runtime notes
 
 - Requires `blurkit-wasm-codecs` at execution time.
-- Missing wasm codecs throws `BLURKIT_MISSING_WASM_CODECS` with install guidance.
+- Missing wasm codecs throw `BLURKIT_MISSING_WASM_CODECS` with install guidance.
 - Decode support is limited to PNG, JPEG, and WebP.
 - `encodeMany()` is fail-fast.
 
